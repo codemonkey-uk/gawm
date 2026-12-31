@@ -48,4 +48,4 @@ This profile is made available by IDEAlliance®, with permission of X-Rite, Inc.
 
 GAWM is live here: [gawm.link](https://gawm.link).
 
-GAWM runs on PHP 8.2.
+GAWM runs on PHP 8.3.
